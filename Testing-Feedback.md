@@ -11,6 +11,7 @@ This is feedback from an ATG test session on Fri. April 8, 2016.
 - User expects to be able to search library by file name/title to find an image they want to add to their collection.
 - Ability to set a description for the collection (expect it to be near the title field?).
 - Ability to reorder images in the collection. This appears to be a regression since that ability is no longer present in the tool.
+- When the list of collections gets too long (i.e. 12+), the last collection's gear icon menu gets cut off.
 
 **Image Detail**
 - Section heights are a little offset.
