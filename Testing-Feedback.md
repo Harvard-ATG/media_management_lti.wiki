@@ -1,3 +1,5 @@
+This is feedback from an ATG test sessions on Fri. April 8, 2016.
+
 **Course Collections**
 - User expects to be able to get to the library from the course collections list, but they can only get to it when they are editing a specific collection.
 
