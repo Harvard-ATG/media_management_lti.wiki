@@ -14,6 +14,7 @@
 - Section heights are a little offset.
 - Images slow to load when very high-res (i.e. 16mb+). 
 - After the metadata is saved, user expects the metadata to go back to "view" mode.
+- If the user cancels editing metadata, but has added a new metadata field (or a couple) without saving, the "view" mode should reset the fields.
 
 **Mirador Viewer**
 - Big issue with not being able to see image-specific metadata (title, description, metadata).
