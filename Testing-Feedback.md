@@ -5,7 +5,8 @@
 - Show the user some visual indication that they've added an image from the course library to their collection (checkmark next to image?).
 - Not obvious how to edit the collection title (need to know to look for the pencil icon and click on it.)
 - User expects to be able to change the layout of the collection from gallery/thumbnails to some kind of list view in the same way they can when viewing the course image library.
-- Expect to be able to upload a TIFF file.
+- User expects to be able to upload a TIFF file, which is the only viable option to JP2 for very high-res images since JP2 requires a license.
+- User expects to be able to search library by file name/title to find an image they want to add to their collection.
 
 **Image Detail**
 - Section heights are a little offset.
