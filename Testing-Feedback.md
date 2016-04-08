@@ -4,6 +4,7 @@
 **Edit Collection**
 - Show the user some visual indication that they've added an image from the course library to their collection (checkmark next to image?).
 - Not obvious how to edit the collection title (need to know to look for the pencil icon and click on it.)
+- User expects to be able to change the layout of the collection from gallery/thumbnails to some kind of list view in the same way they can when viewing the course image library.
 
 **Mirador Viewer**
 - Big issue with not being able to see image-specific metadata (title, description, metadata).
