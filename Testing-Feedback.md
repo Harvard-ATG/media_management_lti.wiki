@@ -7,6 +7,7 @@
 - User expects to be able to change the layout of the collection from gallery/thumbnails to some kind of list view in the same way they can when viewing the course image library.
 - User expects to be able to upload a TIFF file, which is the only viable option to JP2 for very high-res images since JP2 requires a license.
 - User expects to be able to search library by file name/title to find an image they want to add to their collection.
+- Ability to set a description for the collection (expect it to be near the title field?).
 
 **Image Detail**
 - Section heights are a little offset.
@@ -14,3 +15,4 @@
 
 **Mirador Viewer**
 - Big issue with not being able to see image-specific metadata (title, description, metadata).
+- When changing a file name/title, it doesn't seem to be reflected in Mirador, which still shows the old file name/title even after refreshing.
