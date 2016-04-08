@@ -1,11 +1,14 @@
-**Image Detail**
-- Section heights are a little offset.
+**Course Collections**
+- User expects to be able to get to the library from the course collections list, but they can only get to it when they are editing a specific collection.
 
 **Edit Collection**
 - Show the user some visual indication that they've added an image from the course library to their collection (checkmark next to image?).
 - Not obvious how to edit the collection title (need to know to look for the pencil icon and click on it.)
 - User expects to be able to change the layout of the collection from gallery/thumbnails to some kind of list view in the same way they can when viewing the course image library.
 - Expect to be able to upload a TIFF file.
+
+**Image Detail**
+- Section heights are a little offset.
 
 **Mirador Viewer**
 - Big issue with not being able to see image-specific metadata (title, description, metadata).
