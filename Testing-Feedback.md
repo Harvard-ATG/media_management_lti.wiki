@@ -9,6 +9,7 @@
 
 **Image Detail**
 - Section heights are a little offset.
+- Images slow to load when very high-res (i.e. 16mb+). 
 
 **Mirador Viewer**
 - Big issue with not being able to see image-specific metadata (title, description, metadata).
