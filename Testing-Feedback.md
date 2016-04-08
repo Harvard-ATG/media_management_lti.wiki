@@ -18,8 +18,9 @@ This is feedback from an ATG test session on Fri. April 8, 2016.
 **Image Detail**
 - Section heights are a little offset.
 - Images slow to load when very high-res (i.e. 16mb+). 
-- After the metadata is saved, user expects the metadata to go back to "view" mode.
-- If the user cancels editing metadata, but has added a new metadata field (or a couple) without saving, the "view" mode should reset the fields.
+- [FIXED](https://github.com/Harvard-ATG/media_management_lti/pull/53/commits/8156115a2c41a4ff5ad44ab3f7e72d7193318065) Metadata input UI issues:
+    - After the metadata is saved, user expects the metadata to go back to "view" mode.
+    - If the user cancels editing metadata, but has added a new metadata field (or a couple) without saving, the "view" mode should reset the fields.
 - It's possible to resize the textarea so that its width goes off-screen and the user can no longer resize it. Can we constrain the width so it can't be resized so that it goes off screen?
 
 **Mirador Viewer**
