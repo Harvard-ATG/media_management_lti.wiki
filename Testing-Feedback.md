@@ -15,6 +15,7 @@
 - Images slow to load when very high-res (i.e. 16mb+). 
 - After the metadata is saved, user expects the metadata to go back to "view" mode.
 - If the user cancels editing metadata, but has added a new metadata field (or a couple) without saving, the "view" mode should reset the fields.
+- It's possible to resize the textarea so that its width goes off-screen and the user can no longer resize it. Can we constrain the width so it can't be resized so that it goes off screen?
 
 **Mirador Viewer**
 - Big issue with not being able to see image-specific metadata (title, description, metadata).
