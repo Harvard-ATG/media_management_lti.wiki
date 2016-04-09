@@ -3,17 +3,17 @@ This is feedback from an ATG test session on Fri. April 8, 2016.
 1. **Course Collections**
   1. User expects to be able to get to the library from the course collections list, but they can only get to it when they are editing a specific collection.
 
-**Edit Collection**
-- Show the user some visual indication when they've added an image from the course library to their collection (checkmark next to image?). This is a big issue when they are in list view and there are a lot of images, because they may have scrolled down so much they can no longer see the collection panel on the screen.
-- Not obvious how to edit the collection title (need to know to look for the pencil icon and click on it.)
-- User expects to be able to change the layout of the collection from gallery/thumbnails to some kind of list view in the same way they can when viewing the course image library.
-- User expects to be able to upload a TIFF file, which is the only viable option to JP2 for very high-res images since JP2 requires a license.
-- User expects to be able to search library by file name/title to find an image they want to add to their collection.
-- Ability to set a description for the collection (expect it to be near the title field?).
-- Ability to reorder images in the collection. This appears to be a regression since that ability is no longer present in the tool.
-- When the list of collections gets too long (i.e. 12+), the last collection's gear icon menu gets cut off.
-- Have we considered adding the ability to publish/unpublish collections?
-- On the *View Image* icon in the course image library, should specify that it's *View/Edit*, otherwise it might not be clear to the user that that's where they go to edit the image information.
+1. **Edit Collection**
+  1. Show the user some visual indication when they've added an image from the course library to their collection (checkmark next to image?). This is a big issue when they are in list view and there are a lot of images, because they may have scrolled down so much they can no longer see the collection panel on the screen.
+  1. Not obvious how to edit the collection title (need to know to look for the pencil icon and click on it.)
+  1. User expects to be able to change the layout of the collection from gallery/thumbnails to some kind of list view in the same way they can when viewing the course image library.
+  1. User expects to be able to upload a TIFF file, which is the only viable option to JP2 for very high-res images since JP2 requires a license.
+  1. User expects to be able to search library by file name/title to find an image they want to add to their collection.
+  1. Ability to set a description for the collection (expect it to be near the title field?).
+  1. Ability to reorder images in the collection. This appears to be a regression since that ability is no longer present in the tool.
+  1. When the list of collections gets too long (i.e. 12+), the last collection's gear icon menu gets cut off.
+  1. Have we considered adding the ability to publish/unpublish collections?
+  1. On the *View Image* icon in the course image library, should specify that it's *View/Edit*, otherwise it might not be clear to the user that that's where they go to edit the image information.
 
 **Image Detail**
 - Section heights are a little offset.
