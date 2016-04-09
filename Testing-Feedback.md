@@ -1,9 +1,9 @@
 This is feedback from an ATG test session on Fri. April 8, 2016.
 
-1. **Course Collections**
+A. **Course Collections**
   1. User expects to be able to get to the library from the course collections list, but they can only get to it when they are editing a specific collection.
 
-1. **Edit Collection**
+B. **Edit Collection**
   1. Show the user some visual indication when they've added an image from the course library to their collection (checkmark next to image?). This is a big issue when they are in list view and there are a lot of images, because they may have scrolled down so much they can no longer see the collection panel on the screen.
   1. Not obvious how to edit the collection title (need to know to look for the pencil icon and click on it.)
   1. User expects to be able to change the layout of the collection from gallery/thumbnails to some kind of list view in the same way they can when viewing the course image library.
