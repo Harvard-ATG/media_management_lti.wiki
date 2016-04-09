@@ -21,7 +21,7 @@ C. **Image Detail**
   1. [FIXED](https://github.com/Harvard-ATG/media_management_lti/pull/53/commits/8156115a2c41a4ff5ad44ab3f7e72d7193318065) Metadata input UI issues:
     1. After the metadata is saved, user expects the metadata to go back to "view" mode.
     1. If the user cancels editing metadata, but has added a new metadata field (or a couple) without saving, the "view" mode should reset the fields.
-  1. It's possible to resize the textarea so that its width goes off-screen and the user can no longer resize it. Can we constrain the width so it can't be resized so that it goes off screen? (see [Stack Overflow blog](http://stackoverflow.com/questions/15248804/how-to-create-a-fixed-size-twitter-bootstrap-text-area) to constrain horizontal width of resizable text area)
+  1. It's possible to resize the textarea so that its width goes off-screen and the user can no longer resize it. Can we constrain the width so it can't be resized so that it goes off screen? _(see [Stack Overflow blog](http://stackoverflow.com/questions/15248804/how-to-create-a-fixed-size-twitter-bootstrap-text-area) to constrain horizontal width of resizable text area)_
 
 D. **Mirador Viewer**
   1. Big issue with not being able to see image-specific metadata (title, description, metadata).
