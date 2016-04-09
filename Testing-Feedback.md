@@ -15,14 +15,14 @@ B. **Edit Collection**
   1. Have we considered adding the ability to publish/unpublish collections?
   1. On the *View Image* icon in the course image library, should specify that it's *View/Edit*, otherwise it might not be clear to the user that that's where they go to edit the image information.
 
-**Image Detail**
-- Section heights are a little offset.
-- Images slow to load when very high-res (i.e. 16mb+). 
-- [FIXED](https://github.com/Harvard-ATG/media_management_lti/pull/53/commits/8156115a2c41a4ff5ad44ab3f7e72d7193318065) Metadata input UI issues:
-    - After the metadata is saved, user expects the metadata to go back to "view" mode.
-    - If the user cancels editing metadata, but has added a new metadata field (or a couple) without saving, the "view" mode should reset the fields.
-- It's possible to resize the textarea so that its width goes off-screen and the user can no longer resize it. Can we constrain the width so it can't be resized so that it goes off screen?
+C. **Image Detail**
+  1. Section heights are a little offset.
+  1. Images slow to load when very high-res (i.e. 16mb+). 
+  1. [FIXED](https://github.com/Harvard-ATG/media_management_lti/pull/53/commits/8156115a2c41a4ff5ad44ab3f7e72d7193318065) Metadata input UI issues:
+    1. After the metadata is saved, user expects the metadata to go back to "view" mode.
+    1. If the user cancels editing metadata, but has added a new metadata field (or a couple) without saving, the "view" mode should reset the fields.
+  1. It's possible to resize the textarea so that its width goes off-screen and the user can no longer resize it. Can we constrain the width so it can't be resized so that it goes off screen?
 
-**Mirador Viewer**
-- Big issue with not being able to see image-specific metadata (title, description, metadata).
-- When changing a file name/title, it doesn't seem to be reflected in Mirador, which still shows the old file name/title even after refreshing.
+D. **Mirador Viewer**
+  1. Big issue with not being able to see image-specific metadata (title, description, metadata).
+  1. When changing a file name/title, it doesn't seem to be reflected in Mirador, which still shows the old file name/title even after refreshing.
