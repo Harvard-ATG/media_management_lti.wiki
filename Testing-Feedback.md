@@ -5,7 +5,7 @@ A. **Course Collections**
 
 B. **Edit Collection**
   1. Show the user some visual indication when they've added an image from the course library to their collection (checkmark next to image?). This is a big issue when they are in list view and there are a lot of images, because they may have scrolled down so much they can no longer see the collection panel on the screen.
-  1. Not obvious how to edit the collection title (need to know to look for the pencil icon and click on it.)
+  1. Not obvious how to edit the collection title (need to know to look for the pencil icon and click on it.) ([See recommandation](https://github.com/Harvard-ATG/ATG-UX/commit/54172e9c93b25418da869146df8e7f632087edca#diff-542ccaffd3c6cc96030425fbb552f75a))
   1. User expects to be able to change the layout of the collection from gallery/thumbnails to some kind of list view in the same way they can when viewing the course image library.
   1. User expects to be able to upload a TIFF file, which is the only viable option to JP2 for very high-res images since JP2 requires a license.
   1. User expects to be able to search library by file name/title to find an image they want to add to their collection.
