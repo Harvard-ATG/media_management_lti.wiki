@@ -9,4 +9,5 @@ This is feedback from an ATG test session on Wed. April 27, 2016.
 
 **Mirador**
 
-- Regardless of the available screen size, Mirador always seems to have its height set to 500px. Ideally, Mirador should maximize the height so it can fit on screen.
+- Sizing issue
+    - Regardless of the available screen size, Mirador always seems to have its height set to 500px. Ideally, Mirador should maximize the height so it can fit on screen.
