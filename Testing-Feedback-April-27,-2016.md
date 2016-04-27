@@ -1,5 +1,11 @@
 This is feedback from an ATG test session on Wed. April 27, 2016.
 
+**Collection List**
+- On the last collection item, if I select the gear icon, I can't see the delete option unless I scroll down the window.
+
+**Manage Collection**
+- We might want to remove the id from the warning dialog that appears when you try to delete an image.
+
 **Image Details**
 
 - Image name issue
